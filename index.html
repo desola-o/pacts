@@ -1,4 +1,3 @@
-<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,7 +15,6 @@ body{min-width:980px;font-family:var(--hr);font-weight:300;color:var(--navy);fon
 a{color:inherit;text-decoration:none;cursor:pointer}
 ul{list-style:none}
 
-/* header */
 header{position:relative;height:93px;z-index:49;display:flex;align-items:flex-start}
 header .rule{position:absolute;left:0;right:0;bottom:0;border-top:1px solid var(--line)}
 .mb{display:none}
@@ -28,7 +26,6 @@ nav li{height:21px;position:relative}
 nav a{display:block;height:21px;line-height:21px;padding-left:15px;font:500 14px/21px var(--fu);color:#000;white-space:nowrap;transition:color .4s}
 nav a:hover{color:var(--red)}
 
-/* dropdown menus */
 nav .drop{display:none;position:absolute;top:21px;left:0;background:#fafafa;box-shadow:0 4px 12px rgba(0,0,0,.15);border-radius:2px;min-width:220px;padding:8px 0;z-index:200;flex-direction:column}
 nav .drop.r{left:auto;right:0}
 nav li:hover > .drop,nav li.open > .drop{display:flex}
@@ -36,7 +33,6 @@ nav .drop li{height:auto;width:auto!important}
 nav .drop a{height:auto;line-height:1.4;padding:8px 18px;font:400 13px/1.4 var(--hr);color:#000;white-space:nowrap}
 nav .drop a:hover{color:var(--red);background:#f0f0f0}
 
-/* layout blocks */
 .strip{display:flex;margin:0 80px;min-width:980px;position:relative}
 .col{position:relative;background:var(--sand);min-width:0}
 .img{position:absolute;inset:0;background-size:cover;background-position:center;background-repeat:no-repeat}
@@ -48,14 +44,12 @@ p.b{font:300 17px/1.6em var(--hr);color:#000}
 .lnk{display:block;height:24px;font:700 17px/24px var(--hr);color:#000;box-shadow:0 1px 0 0 var(--red);white-space:nowrap;transition:color .4s}
 .lnk:hover{color:var(--red)}
 
-/* hero — 1px side rules matching on desktop */
 .hero{margin:0 80px 14px;min-height:615px;border:1px solid var(--line);border-top:0}
 .hero .col{flex:490 1 0;display:flex;flex-direction:column;justify-content:center}
 .hero .in{padding-left:35px}
 .btn{display:flex;align-items:center;justify-content:center;width:158px;height:40px;background:var(--red);border:1px solid transparent;color:#fff;font:500 14px/1 var(--hr);letter-spacing:.01em;transition:all .2s}
 .btn:hover{background:#000;border-color:var(--red)}
 
-/* sections */
 .t2{margin-bottom:12px}
 .t2 .col{flex:1}
 .t2 h1{font:400 23px/1.3 var(--hr);letter-spacing:-.02em;color:#000;margin:18px auto;text-align:center;width:100%}
@@ -67,7 +61,6 @@ p.b{font:300 17px/1.6em var(--hr);color:#000}
 .c2.sh{box-shadow:0 5px 4px rgba(0,0,0,.6)}
 .white{background:#fff}
 
-/* footer */
 footer{position:relative}
 footer .rule{border-top:1px solid var(--line)}
 .fs{display:flex;min-width:980px;min-height:473px}
@@ -78,17 +71,14 @@ footer .rule{border-top:1px solid var(--line)}
 .ft u{text-decoration:underline}
 .fb{height:53px;min-width:980px;background:#fff}
 
-/* social — decorative, not interactive */
 .social{position:fixed;left:29px;bottom:34px;z-index:60}
 .social li{width:26px;height:26px;margin-bottom:11px}
 .social li:last-child{margin-bottom:0}
 .social img{width:26px;height:26px;display:block}
 
-/* responsive */
 @media (max-width:900px){
   body{min-width:0}
   header{height:72px;align-items:center}
-  header .rule{top:auto;bottom:0}
   .logo{margin:0 0 0 24px;width:112px;height:55px}
   .logo img{width:112px;height:55px}
   .mb{display:flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin:0 24px 0 auto;padding:0 10px;background:none;border:0;cursor:pointer}
@@ -105,7 +95,6 @@ footer .rule{border-top:1px solid var(--line)}
   nav .drop a{padding:8px 36px;font-size:14px}
 
   .strip{flex-direction:column;margin:0 16px;min-width:0}
-  /* hero — both sides use the identical 1px rule and sit above background */
   .hero{margin:0 16px;min-height:0;border:0;position:relative}
   .hero::before,.hero::after{
     content:"";
@@ -115,14 +104,13 @@ footer .rule{border-top:1px solid var(--line)}
     width:1px;
     background:var(--line);
     pointer-events:none;
-    z-index:1; /* Ensures the left line matches the right line without being hidden */
+    z-index:1;
   }
   .hero::before{left:0}
   .hero::after{right:0}
   .hero .col{display:block}
   .hero .col,.r3 .col,.r4 .col,.r5 .col,.t2 .col{flex:none;width:100%;height:auto}
   .r3,.r4,.r5{min-height:0}
-  .hero .in{display:block;padding:40px 24px!important;width:auto!important}
   .in{padding:40px 24px!important;width:auto!important}
   .in>*{width:auto!important;max-width:100%}
   .in a.lnk{width:max-content!important}
@@ -133,13 +121,11 @@ footer .rule{border-top:1px solid var(--line)}
   .t2{margin-bottom:0}
   .t2 h1{margin:28px 24px;width:auto;font-size:21px;text-align:left}
   .c2.sh{box-shadow:none}
-  .r5 .c1 .in,.r5 .c3 .in{padding-top:40px!important}
 
   .fs{flex-direction:column;min-height:0;padding-bottom:24px}
   .fs .in{padding:0!important;margin:0 24px!important;width:auto!important}
   .fh{margin-top:36px}
   .f3 .in p:last-child{margin:32px 0 0!important;text-align:left}
-  .f3 .in p.ft{width:auto!important}
   .fb{min-width:0;height:24px}
   footer .rule{margin:0}
   .social{position:static;display:flex;gap:11px;padding:24px 24px 40px;background:#fff}
@@ -181,7 +167,6 @@ footer .rule{border-top:1px solid var(--line)}
 </header>
 
 <main>
-  <!-- hero -->
   <section class="strip hero">
     <div class="col">
       <div class="in" style="padding-left:35px">
@@ -189,47 +174,43 @@ footer .rule{border-top:1px solid var(--line)}
         <a class="btn" href="https://pactsafrica.org/about" style="margin-top:21px">Learn More</a>
       </div>
     </div>
-    <div class="col"><div class="img" data-i="8bda2d_ab9cc0da1f0645ed9c05558592a6991f" style="background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_ab9cc0da1f0645ed9c05558592a6991f~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div></div>
+    <div class="col"><div class="img" style="background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_ab9cc0da1f0645ed9c05558592a6991f~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div></div>
   </section>
 
-  <!-- heading -->
   <section class="strip t2">
     <div class="col"><h1>Patient-Centered Sickle Cell Disease Management in Sub-Saharan Africa</h1></div>
   </section>
 
-  <!-- about -->
   <section class="strip r3">
-    <div class="col"><div class="img" data-i="8bda2d_84616eecae304f14a166a865ddcbdfc7" style="opacity: 0.06; background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_84616eecae304f14a166a865ddcbdfc7~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div>
+    <div class="col"><div class="img" style="opacity: 0.06; background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_84616eecae304f14a166a865ddcbdfc7~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div>
       <div class="in" style="padding:104px 0 0 35px;max-width:439px">
         <h3 style="max-width:345px;margin:0 0 14px">A collaborative approach <br>to combating SCD in SSA</h3>
         <p class="b" style="max-width:403px;margin:0 0 42px">PACTS is a research collaboration between&nbsp;<a href="https://www.lstmed.ac.uk/" target="_blank" rel="noopener">Liverpool School of Tropical Medicine, UK</a>,&nbsp;<a href="https://www.uniabuja.edu.ng/" target="_blank" rel="noopener">University of Abuja</a>,&nbsp;<a href="https://www.unza.zm/" target="_blank" rel="noopener">University of Zambia</a>,&nbsp;<a href="https://apps.knust.edu.gh/admissions/" target="_blank" rel="noopener">Kwame Nkrumah University of Science and Technology</a>,&nbsp;<a href="https://www.syracuse.edu/" target="_blank" rel="noopener">Syracuse University</a>, and&nbsp;<a href="https://www.imperial.ac.uk/" target="_blank" rel="noopener">Imperial College London</a>.</p>
         <a class="lnk" href="https://pactsafrica.org/about" style="width:92px">Learn More</a>
       </div></div>
-    <div class="col"><div class="img" data-i="8bda2d_1ade330e417c415883a89b567f99f8fa" style="background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_1ade330e417c415883a89b567f99f8fa~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div></div>
+    <div class="col"><div class="img" style="background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_1ade330e417c415883a89b567f99f8fa~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div></div>
   </section>
 
-  <!-- work packages -->
   <section class="strip r4">
-    <div class="col c1"><div class="img" data-i="8bda2d_18dea29e2b3f4c8faaff33168828e9f8" style="background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_18dea29e2b3f4c8faaff33168828e9f8~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div></div>
-    <div class="col c2 sh"><div class="img" data-i="8bda2d_11cc97c1a31347a9ab0987068edfeb1d" style="opacity: 0.07; background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_11cc97c1a31347a9ab0987068edfeb1d~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div>
+    <div class="col c1"><div class="img" style="background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_18dea29e2b3f4c8faaff33168828e9f8~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div></div>
+    <div class="col c2 sh"><div class="img" style="opacity: 0.07; background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_11cc97c1a31347a9ab0987068edfeb1d~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div>
       <div class="in" style="padding:82px 0 0 46px;max-width:289px">
         <h3 class="s" style="max-width:235px;margin-bottom:16px">Work Packages</h3>
         <p class="b" style="max-width:243px;margin-bottom:19px">Explore our diverse research programs aimed at addressing the unique healthcare challenges faced by patients with SCD in Sub-Saharan Africa.</p>
         <a class="lnk" href="https://pactsafrica.org/work-packages-1-1" style="width:124px">View Packages</a>
       </div></div>
-    <div class="col c3"><div class="img" data-i="8bda2d_ee96be9e5016478a97defb9ce042d108" style="background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_ee96be9e5016478a97defb9ce042d108~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div></div>
+    <div class="col c3"><div class="img" style="background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_ee96be9e5016478a97defb9ce042d108~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div></div>
   </section>
 
-  <!-- news + publications -->
   <section class="strip r5">
-    <div class="col c1"><div class="img" data-i="8bda2d_34f2b52114714105a0ca60363541289c" style="opacity: 0.07; background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_34f2b52114714105a0ca60363541289c~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div>
+    <div class="col c1"><div class="img" style="opacity: 0.07; background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_34f2b52114714105a0ca60363541289c~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div>
       <div class="in" style="padding:89px 0 0 36px;max-width:252px">
         <h3 class="s" style="max-width:200px;margin:0 0 17px">Latest News <br>&amp; Events</h3>
         <p class="b" style="max-width:216px;margin-bottom:22px">Stay informed about the latest developments, events, and breakthroughs in the field of SCD research.</p>
         <a class="lnk" href="https://pactsafrica.org/news-and-events" style="width:67px">View All</a>
       </div></div>
-    <div class="col c2 white"><div class="img" data-i="8bda2d_243b1704fd28467f8886f9ae76a177c3" style="background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_243b1704fd28467f8886f9ae76a177c3~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div></div>
-    <div class="col c3"><div class="img" data-i="8bda2d_bf5121950ce2412f81dab7d0d75c0983" style="opacity: 0.07; background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_bf5121950ce2412f81dab7d0d75c0983~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div>
+    <div class="col c2 white"><div class="img" style="background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_243b1704fd28467f8886f9ae76a177c3~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div></div>
+    <div class="col c3"><div class="img" style="opacity: 0.07; background-image: url(&quot;https://static.wixstatic.com/media/8bda2d_bf5121950ce2412f81dab7d0d75c0983~mv2.jpg/v1/fit/w_1400,h_1400,al_c,q_80/img.jpg&quot;);"></div>
       <div class="in" style="padding:92px 0 0 42px;max-width:331px">
         <h3 class="s" style="max-width:265px;margin-bottom:15px">Publications &amp; Resources</h3>
         <p class="b" style="max-width:289px;margin-bottom:18px">Discover resources, publications, &amp; opportunities for collaboration with PACTS Africa in our shared mission to combat SCD in Sub-Saharan Africa.</p>
@@ -257,7 +238,7 @@ footer .rule{border-top:1px solid var(--line)}
         <a href="https://www.lstmed.ac.uk/" target="_blank" rel="noopener">Liverpool School of Tropical Medicine</a><br>
         <a href="https://www.uniabuja.edu.ng/" target="_blank" rel="noopener">University of Abuja</a><br>
         <a href="https://www.unza.zm/" target="_blank" rel="noopener">University of Zambia</a><br>
-        <a href="https://www.knust.edu.gh/" target="_blank" rel="noopener">Kwame Nkrumah University. Ghana</a><br>
+        <a href="https://www.knust.edu.gh/" target="_blank" rel="noopener">Kwame Nkrumah University, Ghana</a><br>
         <a href="https://www.syracuse.edu/" target="_blank" rel="noopener">Syracuse University</a><br>
         <a href="https://www.imperial.ac.uk/" target="_blank" rel="noopener">Imperial College London</a>
       </p>
@@ -275,25 +256,14 @@ footer .rule{border-top:1px solid var(--line)}
 </ul>
 
 <script>
-/* lazy background images */
-var B="https://static.wixstatic.com/media/";
-document.querySelectorAll("[data-i]").forEach(function(e){
-  var id=e.getAttribute("data-i")+"~mv2.jpg",w=e.getAttribute("data-w")||1400;
-  var u=B+id+"/v1/fit/w_"+w+",h_"+w+",al_c,q_80/img.jpg";
-  if(e.tagName==="IMG")e.src=u;else e.style.backgroundImage='url("'+u+'")';
-});
-
-/* nav: burger + tap-to-expand submenus on touch widths */
 var nav=document.getElementById("site-nav"),mb=document.querySelector(".mb");
 if(nav&&mb){
-  var mq=window.matchMedia("(max-width:900px)"),pairs=[],k=0;
+  var mq=window.matchMedia("(max-width:900px)"),pairs=[];
 
   nav.querySelectorAll("li").forEach(function(li){
     var drop=li.querySelector(":scope > .drop");
     if(!drop)return;
     var link=li.querySelector(":scope > a");
-    drop.id=drop.id||"nav-drop-"+(++k);
-    link.setAttribute("aria-controls",drop.id);
     pairs.push({li:li,link:link});
   });
 
@@ -334,4 +304,3 @@ if(nav&&mb){
 </script>
 
 </body>
-</html>
